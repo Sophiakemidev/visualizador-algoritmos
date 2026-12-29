@@ -1,6 +1,6 @@
 # Visualizador de Algoritmos
 
-![CI](https://github.com/SophiaAkemi1/visualizador-algoritmos/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Sophiakemidev/visualizador-algoritmos/actions/workflows/ci.yml/badge.svg)
 
 Site interativo que mostra, passo a passo, como algoritmos clássicos funcionam.
 
